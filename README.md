@@ -11,6 +11,23 @@ version screen for screen: same five tabs, same layout, same colours, typography
 
 ---
 
+## Which repository holds what
+
+| Repository | Contents |
+|---|---|
+| **`india-builds-atlas-swift-ios`** ← this one | The **native SwiftUI** app. All Swift code lives here and nowhere else — no Kotlin. |
+| [`india-builds-atlas-cmm`](https://github.com/ashish7836/india-builds-atlas-cmm) | The **Compose Multiplatform** project: the same UI written in Kotlin/Compose for iOS + desktop, plus the Android APK |
+| [`india-builds-claude-android`](https://github.com/ashish7836/india-builds-claude-android) | The **Android** app (Jetpack Compose) this one mirrors |
+
+Two independent iOS implementations of the same app exist: this SwiftUI one, and the Compose
+Multiplatform one in `india-builds-atlas-cmm`. They are kept in separate repositories so neither
+mixes into the other.
+
+**Status: written, never compiled.** No Swift toolchain, Xcode or iOS SDK was available on the
+machine that produced this code — see §4 for what to expect on the first build.
+
+---
+
 ## 1. Layout
 
 ```
