@@ -1,0 +1,307 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FF447A1965F3F27AC0F80BD1 /* AtlasLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B77A8EBF6B0F513CBFFD440 /* AtlasLoader.swift */; };
+		27D2E9EA31CB769B064D9CD9 /* AtlasRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA3717B1E819132EB8EF57A0 /* AtlasRootView.swift */; };
+		0D76BAB2F34FE836FDAE767D /* AtlasStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 208124C99A3F53054540F24A /* AtlasStore.swift */; };
+		49ACC5DCD993726A2156817D /* Collections.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D7CF320779E263EBE659D83 /* Collections.swift */; };
+		78D18F9A117AFB35C7C8F3B6 /* Common.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B58678BB6DFF9E099EE70E8 /* Common.swift */; };
+		18A8B23CC8CA6FA54548A84D /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F14C4C8CD054F13B4F67A65B /* ExploreView.swift */; };
+		0059CDD6895EF7C14181754D /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E512DBBB2A0ACB6868F18E3 /* HomeView.swift */; };
+		E9552A30A277C517ACB67D4C /* IndiaBuildsAtlasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBD2ED35DFB24806B4BE2FF7 /* IndiaBuildsAtlasApp.swift */; };
+		8E3F9D3A3AA7249F69034CFA /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1307B80203B77471AF7AB576 /* MapView.swift */; };
+		EDAF1B8EAC8471AA9A2F1F5C /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D2886C4009734174A5467B3 /* Models.swift */; };
+		0D6EE7E57553029D01706742 /* MoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82F57B928B9B7712A7001F4E /* MoreView.swift */; };
+		EA0D98636283F8394B3127D6 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3340FA15CB184A1FB4575034 /* ProjectsView.swift */; };
+		2F6ADFFC187B7476E3F87264 /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F890A6E02A0823B35F4CAFF0 /* Sheets.swift */; };
+		D7D388A1602299ED9E0F394B /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8AC669E4416A7699A370A1F /* Theme.swift */; };
+		2C5FE17638071B1A6F179E2A /* atlas_all.json in Resources */ = {isa = PBXBuildFile; fileRef = 71C7141E1BDC28088FB27911 /* atlas_all.json */; };
+		C6985D2F99F1F3491C934535 /* india_geo.json in Resources */ = {isa = PBXBuildFile; fileRef = CADCD9FEDFF157EAE2BBEDDD /* india_geo.json */; };
+		13FFC6E5065E465FCA2452F3 /* places.json in Resources */ = {isa = PBXBuildFile; fileRef = 72DE76C4A416DFE09409A738 /* places.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		8B77A8EBF6B0F513CBFFD440 /* AtlasLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasLoader.swift; sourceTree = "<group>"; };
+		DA3717B1E819132EB8EF57A0 /* AtlasRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasRootView.swift; sourceTree = "<group>"; };
+		208124C99A3F53054540F24A /* AtlasStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasStore.swift; sourceTree = "<group>"; };
+		9D7CF320779E263EBE659D83 /* Collections.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Collections.swift; sourceTree = "<group>"; };
+		3B58678BB6DFF9E099EE70E8 /* Common.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Common.swift; sourceTree = "<group>"; };
+		F14C4C8CD054F13B4F67A65B /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreView.swift; sourceTree = "<group>"; };
+		3E512DBBB2A0ACB6868F18E3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		FBD2ED35DFB24806B4BE2FF7 /* IndiaBuildsAtlasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IndiaBuildsAtlasApp.swift; sourceTree = "<group>"; };
+		1307B80203B77471AF7AB576 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		8D2886C4009734174A5467B3 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		82F57B928B9B7712A7001F4E /* MoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreView.swift; sourceTree = "<group>"; };
+		3340FA15CB184A1FB4575034 /* ProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectsView.swift; sourceTree = "<group>"; };
+		F890A6E02A0823B35F4CAFF0 /* Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		C8AC669E4416A7699A370A1F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		71C7141E1BDC28088FB27911 /* atlas_all.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = atlas_all.json; sourceTree = "<group>"; };
+		CADCD9FEDFF157EAE2BBEDDD /* india_geo.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = india_geo.json; sourceTree = "<group>"; };
+		72DE76C4A416DFE09409A738 /* places.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = places.json; sourceTree = "<group>"; };
+		E7F6313C81C29AEB63E035A9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F5BF48AA40CAD7891EB709FC /* IndiaBuildsAtlas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IndiaBuildsAtlas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2B731CEFC6751AAE0EC69B98 = {
+			isa = PBXGroup;
+			children = (
+				20F4BD606C0F6D1645AE4919 /* IndiaBuildsAtlas */,
+				86024CAD1E83101D97359D73 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		86024CAD1E83101D97359D73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* IndiaBuildsAtlas.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20F4BD606C0F6D1645AE4919 /* IndiaBuildsAtlas */ = {
+			isa = PBXGroup;
+			children = (
+				8B77A8EBF6B0F513CBFFD440 /* AtlasLoader.swift */,
+				DA3717B1E819132EB8EF57A0 /* AtlasRootView.swift */,
+				208124C99A3F53054540F24A /* AtlasStore.swift */,
+				9D7CF320779E263EBE659D83 /* Collections.swift */,
+				3B58678BB6DFF9E099EE70E8 /* Common.swift */,
+				F14C4C8CD054F13B4F67A65B /* ExploreView.swift */,
+				3E512DBBB2A0ACB6868F18E3 /* HomeView.swift */,
+				FBD2ED35DFB24806B4BE2FF7 /* IndiaBuildsAtlasApp.swift */,
+				1307B80203B77471AF7AB576 /* MapView.swift */,
+				8D2886C4009734174A5467B3 /* Models.swift */,
+				82F57B928B9B7712A7001F4E /* MoreView.swift */,
+				3340FA15CB184A1FB4575034 /* ProjectsView.swift */,
+				F890A6E02A0823B35F4CAFF0 /* Sheets.swift */,
+				C8AC669E4416A7699A370A1F /* Theme.swift */,
+				E7F6313C81C29AEB63E035A9 /* Info.plist */,
+				307A90002D1285ED8C05A9E0 /* Resources */,
+			);
+			path = IndiaBuildsAtlas;
+			sourceTree = "<group>";
+		};
+		307A90002D1285ED8C05A9E0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				71C7141E1BDC28088FB27911 /* atlas_all.json */,
+				CADCD9FEDFF157EAE2BBEDDD /* india_geo.json */,
+				72DE76C4A416DFE09409A738 /* places.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* IndiaBuildsAtlas */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACA669474C6E67BAA5848370 /* Build configuration list for PBXNativeTarget "IndiaBuildsAtlas" */;
+			buildPhases = (
+				F2AB5FB218DA8B84623F4557 /* Sources */,
+				4F6F5CC3FCCF73F75AE9CCF4 /* Frameworks */,
+				55B558C7EF820E6E00E5993B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IndiaBuildsAtlas;
+			productName = IndiaBuildsAtlas;
+			productReference = F5BF48AA40CAD7891EB709FC /* IndiaBuildsAtlas.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 723E12116B77E661166AEF0E /* Build configuration list for PBXProject "IndiaBuildsAtlas" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2B731CEFC6751AAE0EC69B98;
+			productRefGroup = 86024CAD1E83101D97359D73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* IndiaBuildsAtlas */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		55B558C7EF820E6E00E5993B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2C5FE17638071B1A6F179E2A /* atlas_all.json in Resources */,
+				C6985D2F99F1F3491C934535 /* india_geo.json in Resources */,
+				13FFC6E5065E465FCA2452F3 /* places.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF447A1965F3F27AC0F80BD1 /* AtlasLoader.swift in Sources */,
+				27D2E9EA31CB769B064D9CD9 /* AtlasRootView.swift in Sources */,
+				0D76BAB2F34FE836FDAE767D /* AtlasStore.swift in Sources */,
+				49ACC5DCD993726A2156817D /* Collections.swift in Sources */,
+				78D18F9A117AFB35C7C8F3B6 /* Common.swift in Sources */,
+				18A8B23CC8CA6FA54548A84D /* ExploreView.swift in Sources */,
+				0059CDD6895EF7C14181754D /* HomeView.swift in Sources */,
+				E9552A30A277C517ACB67D4C /* IndiaBuildsAtlasApp.swift in Sources */,
+				8E3F9D3A3AA7249F69034CFA /* MapView.swift in Sources */,
+				EDAF1B8EAC8471AA9A2F1F5C /* Models.swift in Sources */,
+				0D6EE7E57553029D01706742 /* MoreView.swift in Sources */,
+				EA0D98636283F8394B3127D6 /* ProjectsView.swift in Sources */,
+				2F6ADFFC187B7476E3F87264 /* Sheets.swift in Sources */,
+				D7D388A1602299ED9E0F394B /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0E2BD88BED7E88BEBB7B5936 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		7A90070ED38201EDC3D73255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B1600BD599E1F33AD24ABDE4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IndiaBuildsAtlas/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.indiabuilds.atlas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8811136B0DE6D0CD5BC5905C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = IndiaBuildsAtlas/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.indiabuilds.atlas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		723E12116B77E661166AEF0E /* Build configuration list for PBXProject "IndiaBuildsAtlas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E2BD88BED7E88BEBB7B5936 /* Debug */,
+				7A90070ED38201EDC3D73255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		ACA669474C6E67BAA5848370 /* Build configuration list for PBXNativeTarget "IndiaBuildsAtlas" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1600BD599E1F33AD24ABDE4 /* Debug */,
+				8811136B0DE6D0CD5BC5905C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
